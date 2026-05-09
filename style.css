@@ -1,0 +1,353 @@
+.bod
+    {
+      display:flex;
+    }
+    .back-img
+    {
+      width:100%;
+    }
+    .total
+    {
+      position:relative;
+    }
+    .tex
+    {
+      position:absolute;
+      display:flex;
+      flex-direction:column;
+      align-items:center;
+      top:18%;
+      left:21%;
+    }
+    p
+    {
+      margin:0;
+    }
+    .first-line
+    {
+      font-size:56px;
+      font-family: "Allura", cursive;
+      color:rgb(158, 36, 36);
+      font-weight:500;
+    }
+    .second-line
+    {
+      font-size:68px;
+      font-family: "Parisienne", cursive;
+      font-weight: bolder;
+      color:rgb(215, 61, 87);
+    }
+    .third-line
+    {
+      width: 241.5px;
+      text-align: center;
+      font-size:16px;
+      font-family:Arial, Helvetica, sans-serif;
+      color:rgb(158, 36, 36);
+      font-weight:500;
+    }
+    .bton
+    {
+      margin-top:18px;
+      background-color:rgb(246, 109, 132);
+      padding:10px 20px;
+      color:white;
+      font-weight:500;
+      border:none;
+      border-radius:60px;
+    }
+    .bton:hover
+    {
+      cursor:pointer;
+    }
+    .grid
+    {
+      display:flex;
+      align-items:center;
+      justify-content:center;
+
+    }
+    .middle
+    {
+      
+      display:flex;
+      position:absolute;
+      flex-wrap:wrap;
+      top:60%;
+      left:45%;
+
+      transform:translateX(-50%);
+
+      gap:20px;
+      justify-content:center;
+
+    }
+    .middle-one,
+    .middle-two,
+    .middle-three,
+    .middle-four
+    {
+      background-color:white;
+      height:100px;
+      width:160px;
+      min-width:120px;
+      border-radius:10px;
+      text-align: center;
+      padding:10px 0;
+      transform :0.15s;
+      transition: box-shadow 0.15s;
+    }
+    .middle-one:hover,
+    .middle-two:hover,
+    .middle-three:hover,
+    .middle-four:hover
+    {
+      transform:translateY(-5px);
+      box-shadow:3px 4px 5px #444444;
+    }
+    .line-1
+    {
+      display:inline-block;
+      font-size:20px;
+      margin-top:10px;
+      margin-bottom:10px;
+    }
+    .middle-two-line-2,
+    .middle-three-line-2,
+    .middle-four-line-2
+    {
+      width:100px;
+      padding-left:28px;
+    }
+    header
+    {
+      background-color:rgba(255, 255, 255, 0.849);
+      backdrop-filter:blur(2px);
+
+      width:100%;
+      height:100px;
+      display:flex;
+      justify-content:center;
+      top:0;
+      left:0;
+      right:0;
+      z-index:200;
+      position:fixed;
+      border-bottom-width:2px;
+      border-bottom-style:solid;
+      border-bottom-color:#afafaf;
+    } 
+    .one
+    {
+      margin-top:-8px;
+      margin-left:-8px;
+      margin-right:-8px;
+      display:flex;
+      position:relative;
+    }
+    .photo
+    {
+      width:100%;
+    } 
+    .heart-photo
+    {
+      width:50px;
+      height:20px;
+      object-fit:contain;
+    }
+    .f-1
+    {
+      display:flex;
+      flex-direction:column;
+      align-items:end;
+      justify-content:center;
+    }
+    .two
+    {
+      height:50px;
+      display:flex;
+      flex-direction:row;
+      align-items:center;
+      margin-bottom:0px;
+    }
+    .mom
+    {
+      margin-bottom:15px;
+      font-family:Ubuntu,Arial;
+      font-size:22px;
+      color:rgb(197, 3, 36);
+    }
+    .three
+    {
+      font-family:Ubuntu,Arial;
+      font-size:15px;
+      color:rgb(197, 3, 36);
+    }
+    .f-4,.f-5
+    {
+      gap:24px;
+    }
+    .f-5
+    {  
+      display:flex;
+      align-items:center;
+      /* gap:170px; */
+      justify-content:end;
+    }
+    .f-4
+    {
+      display:flex;
+      align-items:center;
+      /* gap:100px; */
+      justify-content:end;
+    }
+    .four
+    {
+      display:flex;
+      align-items:center;
+      gap:18px;
+      flex-wrap:wrap;
+      justify-content:center;
+    }
+    .Home,.About_Mom,.Mem,.gallery,.msg,.sup
+    {
+      font-size:15px;
+      border:none;
+      font-family:Poppins,Arial;
+      font-weight:500;
+      background-color:transparent;
+      transition:box-shadow 0.15s;
+    }
+    button:hover
+    {
+      box-shadow:3px 4px 5px #444444;
+      cursor:pointer;
+    }
+    .total-flex
+    {
+      display:flex;
+      justify-content:center;
+    }
+    .f-3
+    {
+      display:flex;
+      align-items:center;
+      justify-content:end;
+    }
+    .photos
+    {
+      padding-top:0px;
+      width:35px;
+    }
+    .love
+    {
+
+      background-color:rgb(207, 15, 47);
+      border:none;
+      height:40px;
+      padding-left:30px;
+      padding-right:30px;
+      border-radius:25px;
+      text-align:center;
+      font-family:Ubuntu,Arial;
+      font-weight:bold;
+      font-size:16px;
+      color:white;
+    } 
+
+    /* MOBILE RESPONSIVE */
+
+    @media(max-width:768px){
+
+    header{
+      height:auto;
+      padding:15px;
+      flex-direction:column;
+      align-items:center;
+    }
+
+    .f-4{
+      flex-direction:column;
+      gap:15px;
+    }
+
+    .four{
+      justify-content:center;
+      gap:10px;
+    }
+
+    .tex{
+      top:120px;
+      left:0;
+      right:0;
+      padding:20px;
+    }
+
+    .first-line{
+      font-size:42px;
+    }
+
+    .second-line{
+      font-size:48px;
+      text-align:center;
+    }
+
+    .third-line{
+      width:90%;
+      font-size:14px;
+    }
+
+    .middle{
+      position:relative;
+      top:auto;
+      left:auto;
+      transform:none;
+
+      margin-top:30px;
+      padding-bottom:30px;
+    }
+
+    .foot{
+      position:relative;
+      padding:30px 20px;
+      text-align:center;
+    }
+
+    .para{
+      width:90%;
+    }
+
+    .photo{
+      min-height:1200px;
+      object-fit:cover;
+    }
+
+    }
+
+    .foot
+    {
+      position:absolute;
+      bottom:0;
+      right:0;
+      left:0;
+      height:130px;
+      display:flex;
+      flex-direction:column;
+      justify-content:center;
+      align-items:center;
+    }
+    .about
+    {
+      font-family:Poppins,Arial;
+      font-size:27px;
+      color:rgb(197, 3, 36);
+    }
+    .para
+    {
+      line-height:1.8;
+      color:rgb(59, 56, 56);
+      font-family:Ubuntu,Arial;
+      font-size:18px;
+      text-wrap:wrap;
+      margin-bottom:15px;
+    }
